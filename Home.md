@@ -18,15 +18,15 @@ To better understand the different types of op-amps, we set out to collect data 
 ## Assembly Procedures
 ### Part 1
 Using the 8-pin op-amp, two 68 kOhm resistors, a voltage source, the 10 kOhm potentiometer, and various connections create a circuit similar to the one pictured below. 
-![](https://imgur.com/4crb83W)
+![](https://i.imgur.com/4crb83W.jpg)
 
 ### Part 2
 Using the 8-pin op-amp, 320 kOhm, 8.2 kOhm, and 150 kOhm resistors, a voltage source, the 10 kOhm potentiometer, and various connections create a circuit similar to the one pictured below. 
-![](https://imgur.com/Hmzf7qd)
+![](https://i.imgur.com/Hmzf7qd.jpg)
 
 ### Part 3
 Using the 8-pin op-amp, 270 kOhm, 1 kOhm, and 1.5 MOhm resistors, the 1 kOhm potentiometer, a voltage source, and various connections create a circuit similar to the one pictured below.
-![](https://imgur.com/Jqvl0oZ)
+![](https://i.imgur.com/Jqvl0oZ.jpg)
 
 ### Part 4
 Construct a voltage follower by using only the voltage source and various connections. Your assembly should look something like the image below. 
