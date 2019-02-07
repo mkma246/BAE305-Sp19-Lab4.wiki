@@ -50,6 +50,7 @@ Using the two frequency adjustment dials on the function generator, turn up the 
 ### Part 3
 
 ### Part 4
+When the frequency increased to about 41.25 kHz the output voltage sine wave began to appear more like a triangle wave. As we continued to increase the frequency, the amplitude began to decrease. 
 
 ## Discussion Questions
 **1. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain**
