@@ -30,7 +30,7 @@ Using the 8-pin op-amp, 270 kOhm, 1 kOhm, and 1.5 MOhm resistors, the 1 kOhm pot
 
 ### Part 4
 Construct a voltage follower by using only the voltage source and various connections. Your assembly should look something like the image below. 
-![](https://imgur.com/UVIubkA)
+![](https://i.imgur.com/UVIubkA.jpg)
 
 ## Test Equiptment
 * Fluke Digital Multimeter (x2)
