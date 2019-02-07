@@ -4,40 +4,52 @@
 ### February 7, 2019
 ***
 ## Summary
-To better understand the different types of op-amps, we set out to collect data from each different type. This involved constructing the circuits around the 8-pin op-amp provided, the use resistors of different values in different configurations, and tests which demonstrated the function of op-amps. In parts 1-3 of this lab, we collected data in an attempt to find the saturation point. In parts 4-6 we played with various voltage inputs to discover when the input and output voltages were equal and used the function generator to experiment with sine, square, and triangle waves as well. By the conclusion of this lab, we successfully discovered the saturation point for parts 1-3 and formed a better understanding of the role of op-amps in the distribution of DC and AC voltage. 
+To better understand the different types of op-amps, we set out to collect data from each different type. This involved constructing the circuits around the 8-pin op-amp provided, the use resistors of different values in different configurations, and tests which demonstrated the function of op-amps. In parts 1-3 of this lab, we collected data in an attempt to find the saturation point. In part 4 we played with various voltage inputs to discover when the input and output voltages were equal and used the function generator to experiment with AC current as well. By the conclusion of this lab, we successfully discovered the saturation point for parts 1-3 and formed a better understanding of the role of op-amps in the distribution of DC and AC voltage and frequency. 
 
 ## Materials
 * DC Power Supply
 * Breadboard
 * Various wires
 * Resistors of the following values: 86 kOhm (x2), 330 kOhm, 8.2 kOhm, 150 kOhm, 270 kOhm, 1 kOhm, 1.5 Mohm
-* 1 potentiometer
+* 10 kOhm potentiometer
+* 1 kOhm potentiometer
 * 1 op-amp
 
 ## Assembly Procedures
 ### Part 1
-Using the 8-pin op-amp, two 68 kOhm resistors, a voltage source, and various connections create a circuit similar to the one pictured below. 
+Using the 8-pin op-amp, two 68 kOhm resistors, a voltage source, the 10 kOhm potentiometer, and various connections create a circuit similar to the one pictured below. 
+
 
 ### Part 2
-Using the 8-pin op-amp, 320 kOhm, 8.2 kOhm, and 150 kOhm resistors, a voltage source, and various connections create a circuit similar to the one pictured below. 
+Using the 8-pin op-amp, 320 kOhm, 8.2 kOhm, and 150 kOhm resistors, a voltage source, the 10 kOhm potentiometer, and various connections create a circuit similar to the one pictured below. 
+
 
 ### Part 3
-Using the 8-pin op-amp, 270 kOhm, 1 kOhm, and 1.5 MOhm resistors, a voltage source, and various connections create a circuit similar to the one pictured below.
+Using the 8-pin op-amp, 270 kOhm, 1 kOhm, and 1.5 MOhm resistors, the 1 kOhm potentiometer, a voltage source, and various connections create a circuit similar to the one pictured below.
+
 
 ### Part 4
+Construct a voltage follower by using only the voltage source and various connections. Your assembly should look something like the image below. 
 
-### Part 5
-
-### Part 6 
 
 ## Test Equiptment
-* Fluke Digital Multimeter
+* Fluke Digital Multimeter (x2)
 
 ## Test Procedures
 ### For Parts 1-3:
+Using two Fluke DMMs, attach the leads surrounding "Vo" and "Vi" so the value of each can be observed. Take at least 8 data points of the Vo and Vi values as you adjust the potentiometer. You should eventually reach the saturation point where Vo stagnates at a particular value (for our group the saturation point occurs around 12 V). 
 
+### Part 4
+Using the two frequency adjustment dials on the function generator, turn up the frequency gradually and adjust the window to continually observe the wave functions. Continue this until there is a difference between the wave functions of the input and output is observable - this is the "frequency limit". 
 
 ## Test Results
+### Part 1
+
+### Part 2
+
+### Part 3
+
+### Part 4
 
 ## Discussion Questions
 **1. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain**
