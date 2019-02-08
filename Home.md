@@ -46,14 +46,17 @@ Using the two frequency adjustment dials on the function generator, turn up the 
 ### Part 1
 ![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.16.05%20AM.png?raw=true)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.16.15%20AM.png?raw=true)
+![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.28.57%20AM.png?raw=true)
 
 ### Part 2
 ![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.16.36%20AM.png?raw=true)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.16.41%20AM.png?raw=true)
+![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.29.06%20AM.png?raw=true)
 
 ### Part 3
 ![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.17.35%20AM.png?raw=true)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.17.41%20AM.png?raw=true)
+![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.29.14%20AM.png?raw=true)
 
 ### Part 4
 When the frequency increased to about 41.25 kHz the output voltage sine wave began to appear more like a triangle wave. As we continued to increase the frequency, the amplitude began to decrease. 
