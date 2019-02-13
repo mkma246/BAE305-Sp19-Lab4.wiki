@@ -46,17 +46,17 @@ Using the two frequency adjustment dials on the function generator, turn up the 
 ### Part 1
 ![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.16.05%20AM.png?raw=true)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.16.15%20AM.png?raw=true)
-![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.28.57%20AM.png?raw=true)
+![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-13%20at%2011.18.38%20AM.png?raw=true)
 
 ### Part 2
 ![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.16.36%20AM.png?raw=true)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.16.41%20AM.png?raw=true)
-![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.29.06%20AM.png?raw=true)
+![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-13%20at%2011.18.47%20AM.png?raw=true)
 
 ### Part 3
 ![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.17.35%20AM.png?raw=true)
 ![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.17.41%20AM.png?raw=true)
-![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-08%20at%209.29.14%20AM.png?raw=true)
+![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-13%20at%2011.26.50%20AM.png?raw=true)
 
 ### Part 4
 When the frequency increased to about 41.25 kHz the output voltage sine wave began to appear more like a triangle wave. As we continued to increase the frequency, the amplitude began to decrease. 
@@ -64,7 +64,8 @@ When the frequency increased to about 41.25 kHz the output voltage sine wave beg
 ## Discussion Questions
 **1. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain**
 
-1. 
+1. The performance gain was determined by taking the slope of the regression curves generated after plotting our experimental points (see **Test Results** above). The table below compares each part of our experimental gain to the expected theoretical gain we anticipated and the standard deviation between the two values. In parts 1 and 2 we gained results very similar to those anticipated, while in part 3 our standard deviation was much larger. This is likely attributed to the scale we were working with, as our values changed only incrementally by a few mV. 
+![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-13%20at%2011.28.43%20AM.png?raw=true)
 
 **2. Comment on the limits of op-amp circuits with respect to maximum constructible closed loop gain**
 
