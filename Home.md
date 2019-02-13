@@ -64,18 +64,18 @@ When the frequency increased to about 41.25 kHz the output voltage sine wave beg
 ## Discussion Questions
 **1. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain**
 
-1. The performance gain was determined by taking the slope of the regression curves generated after plotting our experimental points (see **Test Results** above). The table below compares each part of our experimental gain to the expected theoretical gain we anticipated and the standard deviation between the two values. In parts 1 and 2 we gained results very similar to those anticipated, while in part 3 our standard deviation was much larger. This is likely attributed to the scale we were working with, as our values changed only incrementally by a few mV. 
+1. The performance gain was determined by taking the slope of the regression curves generated after plotting our experimental points (see **Test Results** above). The table below compares each part of our experimental gain to the expected theoretical gain we anticipated and the standard deviation between the two values. In parts 1 and 2 we gained results very similar to those anticipated, while in part 3 our standard deviation was much larger. This is likely attributed to the scale we were working with, as our values changed only incrementally by a few mV, and was thus harder to record accurately. 
 
 ![](https://github.com/mkma246/BAE305-Sp19-Lab4/blob/master/Screen%20Shot%202019-02-13%20at%2011.28.43%20AM.png?raw=true)
 
 **2. Comment on the limits of op-amp circuits with respect to maximum constructible closed loop gain**
 
-2. Op-amp circuits are limited by reality -- ideally, closed loop gains would be infinite, but this is unattainable. 
+2. Op-amp circuits are limited by reality -- ideally, closed-loop gains would be infinite, but this is unattainable. 
 
 **3. Are the LM741 op-amps symmetric i.e. does the positive voltage performance equal the negative voltage performance**
 
-3. In all examples of LM741 demonstarted above, the voltage is symetric in the positive and negetive up until the frequency limit is reached. Once the frequency limit is reached, the input no longer changes as the voltage output increases. 
+3. In all examples of LM741 demonstrated above, the voltage is symmetric in the positive and negative up until the frequency limit is reached. Once the frequency limit is reached, the input no longer changes as the voltage output increases. 
 
 **4. Did the integrating and differentiating circuits perform the mathematical operations expected? Explain**
 
-4. Yes. 
+4. Yes. The differentiating op-amp took the sine wave produced from the output channel and converted it to a more triangular shape when the frequency was turned up. The integrating op-amp did the opposite, for it took a triangle wave and turned it into a sine wave. 
